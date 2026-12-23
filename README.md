@@ -89,6 +89,8 @@ In any modern browser. Nothing to download.
   profile, follow and safety
 - [Part 6](https://shrek696.github.io/DuckExplains-6/): terminal, localhost,
   API, error and deploy
+- [Part 8](https://shrek696.github.io/DuckExplains-8/): prompt, model, token,
+  agent and why AI makes things up
 
 ---
 
