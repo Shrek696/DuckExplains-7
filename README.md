@@ -91,6 +91,8 @@ In any modern browser. Nothing to download.
   API, error and deploy
 - [Part 8](https://shrek696.github.io/DuckExplains-8/): prompt, model, token,
   agent and why AI makes things up
+- [Part 9](https://shrek696.github.io/DuckExplains-9/): phishing, 2FA,
+  passwords, cookies and VPN
 
 ---
 
